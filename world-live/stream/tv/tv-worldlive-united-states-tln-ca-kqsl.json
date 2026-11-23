@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8","name":"iptv-org","title":"TLN KQSL"},{"url":"https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8","name":"iptv-org (browser)","title":"TLN KQSL\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://reflector.watchtstv.com/hls/livestream.m3u8","name":"iptv-org","title":"TSTV"},{"url":"https://reflector.watchtstv.com/hls/livestream.m3u8","name":"iptv-org (browser)","title":"TSTV\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://eco.streams.ovh:8081/mastervideotv/index.m3u8","name":"iptv-org","title":"Master Video"},{"url":"https://eco.streams.ovh:8081/mastervideotv/index.m3u8","name":"iptv-org (browser)","title":"Master Video\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

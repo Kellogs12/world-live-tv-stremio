@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://iptv.tapesh.tv/tapesh/playlist.m3u8","name":"iptv-org","title":"PBC Tapesh TV"},{"url":"https://iptv.tapesh.tv/tapesh/playlist.m3u8","name":"iptv-org (browser)","title":"PBC Tapesh TV\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://server.asilivehd.com:3333/live/huilatvlive.m3u8","name":"iptv-org","title":"Huila TV"},{"url":"https://server.asilivehd.com:3333/live/huilatvlive.m3u8","name":"iptv-org (browser)","title":"Huila TV\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

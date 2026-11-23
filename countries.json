@@ -33,7 +33,7 @@
       "flag": "🇨🇦",
       "region": "Americas",
       "description": "Canadian Live TV, News, and Featured Live Channels.",
-      "channel_count": 178,
+      "channel_count": 179,
       "vpn_required": false
     },
     {
@@ -51,7 +51,7 @@
       "flag": "🌐",
       "region": "Global",
       "description": "24/7 World News, Weather, and Sports: CBS News, NBC News, ABC News, BBC News, Sky News, Al Jazeera, DW, France 24, Euronews, Bloomberg, Red Bull TV.",
-      "channel_count": 685,
+      "channel_count": 697,
       "vpn_required": false
     },
     {
@@ -60,7 +60,7 @@
       "flag": "🏆",
       "region": "Sports",
       "description": "Priority Live Sports: Formula 1 & Motorsports, Boxing, UFC & MMA, Soccer (FIFA+, beIN, CBS Golazo), NFL & American Football, NBA Basketball, MLB Baseball, Aussie Rules (7AFL, Channel 7 Melbourne, 7mate), Golf, Tennis, and Cricket.",
-      "channel_count": 216,
+      "channel_count": 233,
       "vpn_required": false
     },
     {
@@ -78,7 +78,7 @@
       "flag": "🎭",
       "region": "Novelas",
       "description": "24/7 Telenovelas, Latin dramas, Telemundo, Univision hits, and international series.",
-      "channel_count": 24,
+      "channel_count": 23,
       "vpn_required": false
     },
     {
@@ -95,8 +95,8 @@
       "name": "World Live TV (By Country)",
       "flag": "🗺️",
       "region": "Global",
-      "description": "Unified Discover catalog sortable across 169 countries/regions without cluttering your Stremio Home Board.",
-      "channel_count": 7974,
+      "description": "Unified Discover catalog sortable across 171 countries/regions without cluttering your Stremio Home Board.",
+      "channel_count": 8127,
       "vpn_required": false
     },
     {

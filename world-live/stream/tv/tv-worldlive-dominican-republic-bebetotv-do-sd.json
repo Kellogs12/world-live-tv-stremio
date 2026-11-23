@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8","name":"iptv-org","title":"Bebeto TV"},{"url":"https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8","name":"iptv-org (browser)","title":"Bebeto TV\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}
