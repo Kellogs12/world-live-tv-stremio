@@ -54,7 +54,10 @@ def plain(name):
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (channel-cards)'})
+    headers = {'User-Agent': 'Mozilla/5.0 (channel-cards)'}
+    if url.startswith('https://api.github.com/') and os.environ.get('GITHUB_TOKEN'):
+        headers['Authorization'] = 'Bearer ' + os.environ['GITHUB_TOKEN']  # else shared runners hit the hourly limit
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read(12_000_000)
 
@@ -292,7 +295,12 @@ def main():
                 pool[key(m['name'])].append(m['poster'])
             m['_card'] = file
     todo = [f for f in jobs if not os.path.exists(os.path.join(ROOT, 'cards', f))]
-    library = logo_library() if todo else {}
+    try:
+        library = logo_library() if todo else {}
+    except OSError as e:
+        # cards are drawn once, so without the logos wait for the next run: the old picture stays meanwhile
+        print('No logo list (%s): new cards wait' % e)
+        library, todo = {}, []
     counts = collections.Counter()
 
     def make(file):
