@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://live.msnetworks.net/suno-news/master.m3u8","name":"iptv-org","title":"Suno News HD"},{"url":"https://live.msnetworks.net/suno-news/master.m3u8","name":"iptv-org (browser)","title":"Suno News HD\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://hls.lulzy.eu/vbase_1080/index.m3u8","name":"iptv-org","title":"Vantage Base"},{"url":"https://hls.lulzy.eu/vbase_1080/index.m3u8","name":"iptv-org (browser)","title":"Vantage Base\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

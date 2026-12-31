@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://video.rionitv.com/hls/live2/rioni2.m3u8","name":"iptv-org","title":"Rioni TV 2"},{"url":"https://video.rionitv.com/hls/live2/rioni2.m3u8","name":"iptv-org (browser)","title":"Rioni TV 2\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

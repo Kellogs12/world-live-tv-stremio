@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://server.asilivehd.com/live/canal4tv.m3u8","name":"iptv-org","title":"Satel Canal 4"},{"url":"https://server.asilivehd.com/live/canal4tv.m3u8","name":"iptv-org (browser)","title":"Satel Canal 4\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

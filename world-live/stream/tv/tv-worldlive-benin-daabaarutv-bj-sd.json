@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://tv.daabaaru.bj/hls/live.m3u8","name":"iptv-org","title":"Daabaaru TV"},{"url":"https://tv.daabaaru.bj/hls/live.m3u8","name":"iptv-org (browser)","title":"Daabaaru TV\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8","name":"iptv-org","title":"GAMTV.cr"},{"url":"https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8","name":"iptv-org (browser)","title":"GAMTV.cr\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://setarehhls.wns.live/hls/stream.m3u8","name":"iptv-org","title":"Setareh TV"},{"url":"https://setarehhls.wns.live/hls/stream.m3u8","name":"iptv-org (browser)","title":"Setareh TV\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

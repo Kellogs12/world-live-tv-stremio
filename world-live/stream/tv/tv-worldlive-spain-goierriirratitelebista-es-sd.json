@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://streaming.gitb.eus/hls/z.m3u8","name":"iptv-org","title":"Goierri Irrati Telebista"},{"url":"https://streaming.gitb.eus/hls/z.m3u8","name":"iptv-org (browser)","title":"Goierri Irrati Telebista\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

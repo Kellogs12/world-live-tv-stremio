@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8","name":"iptv-org","title":"Antena 7"},{"url":"https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8","name":"iptv-org (browser)","title":"Antena 7\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

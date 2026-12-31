@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://s5.hopslan.com/SAT1GOLD0/index.m3u8","name":"iptv-org","title":"SAT.1 Gold HD"},{"url":"https://s5.hopslan.com/SAT1GOLD0/index.m3u8","name":"iptv-org (browser)","title":"SAT.1 Gold HD\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

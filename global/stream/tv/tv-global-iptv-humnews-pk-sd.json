@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://live.msnetworks.net/hum-news/master.m3u8","name":"iptv-org","title":"Hum News"},{"url":"https://live.msnetworks.net/hum-news/master.m3u8","name":"iptv-org (browser)","title":"Hum News\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

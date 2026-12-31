@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8","name":"iptv-org","title":"BRT 1"},{"url":"https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8","name":"iptv-org (browser)","title":"BRT 1\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

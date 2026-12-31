@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://live.msnetworks.net/ary-news/master.m3u8","name":"iptv-org","title":"ARY News"},{"url":"https://live.msnetworks.net/ary-news/master.m3u8","name":"iptv-org (browser)","title":"ARY News\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://51-170-59-73.sslip.io/tv/mixiatv.m3u8","name":"iptv-org","title":"MIXIA TV"},{"url":"https://51-170-59-73.sslip.io/tv/mixiatv.m3u8","name":"iptv-org (browser)","title":"MIXIA TV\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

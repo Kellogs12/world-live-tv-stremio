@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://live.msnetworks.net/axn/master.m3u8","name":"iptv-org","title":"AXN Asia"},{"url":"https://live.msnetworks.net/axn/master.m3u8","name":"iptv-org (browser)","title":"AXN Asia\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

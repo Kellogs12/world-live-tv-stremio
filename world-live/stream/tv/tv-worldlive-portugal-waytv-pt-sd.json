@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8","name":"iptv-org","title":"Way TV"},{"url":"https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8","name":"iptv-org (browser)","title":"Way TV\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

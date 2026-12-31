@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://live.antenna-tv.com/noir/index.m3u8","name":"iptv-org","title":"ANTENNA Noir"},{"url":"https://live.antenna-tv.com/noir/index.m3u8","name":"iptv-org (browser)","title":"ANTENNA Noir\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

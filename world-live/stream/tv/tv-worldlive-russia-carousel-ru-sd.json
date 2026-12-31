@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://stream.russian-tv.com/stream?channel=karusel","name":"iptv-org","title":"Carousel"},{"url":"https://stream.russian-tv.com/stream?channel=karusel","name":"iptv-org (browser)","title":"Carousel\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

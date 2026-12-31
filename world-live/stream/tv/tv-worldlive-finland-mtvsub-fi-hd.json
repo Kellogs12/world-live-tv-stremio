@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://live-fi.tvkaista.net/sub/live.m3u8","name":"iptv-org","title":"MTV Sub"},{"url":"https://live-fi.tvkaista.net/sub/live.m3u8","name":"iptv-org (browser)","title":"MTV Sub\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

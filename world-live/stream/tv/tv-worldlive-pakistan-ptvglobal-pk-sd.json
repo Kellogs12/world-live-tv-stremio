@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://live.msnetworks.net/ptv-global/master.m3u8","name":"iptv-org","title":"PTV Global"},{"url":"https://live.msnetworks.net/ptv-global/master.m3u8","name":"iptv-org (browser)","title":"PTV Global\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

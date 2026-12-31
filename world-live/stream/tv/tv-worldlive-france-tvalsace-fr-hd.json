@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://tvs.kasumay.international/hls/radioalsace.m3u8","name":"iptv-org","title":"TV Alsace"},{"url":"https://tvs.kasumay.international/hls/radioalsace.m3u8","name":"iptv-org (browser)","title":"TV Alsace\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

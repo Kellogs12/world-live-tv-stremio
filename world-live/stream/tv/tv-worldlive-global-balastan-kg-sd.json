@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://stream.utrk.kg/tv/balastan/playlist.m3u8","name":"iptv-org","title":"Balastan"},{"url":"https://stream.utrk.kg/tv/balastan/playlist.m3u8","name":"iptv-org (browser)","title":"Balastan\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

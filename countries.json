@@ -6,7 +6,7 @@
       "flag": "🇺🇸",
       "region": "Americas",
       "description": "US Live News & Weather (CBS, NBC, ABC, Fox Weather, Scripps, Bloomberg, Reuters) and Xumo Free Live TV US.",
-      "channel_count": 1286,
+      "channel_count": 1092,
       "vpn_required": false
     },
     {
@@ -15,7 +15,7 @@
       "flag": "🇦🇺",
       "region": "Oceania",
       "description": "Australian Free-to-Air (ABC, SBS, Seven, Nine, 10, C31), network free channels, and Samsung TV Plus AU.",
-      "channel_count": 295,
+      "channel_count": 397,
       "vpn_required": true
     },
     {
@@ -24,7 +24,7 @@
       "flag": "🇬🇧",
       "region": "Europe",
       "description": "UK Live News (BBC News, Sky News, GB News), Freeview, and Rakuten TV UK.",
-      "channel_count": 353,
+      "channel_count": 312,
       "vpn_required": false
     },
     {
@@ -33,7 +33,7 @@
       "flag": "🇨🇦",
       "region": "Americas",
       "description": "Canadian Live TV, News, and Featured Live Channels.",
-      "channel_count": 179,
+      "channel_count": 90,
       "vpn_required": false
     },
     {
@@ -42,7 +42,7 @@
       "flag": "🇳🇿",
       "region": "Oceania",
       "description": "New Zealand Freeview (TVNZ 1, TVNZ 2, Three, Bravo, Rush, Eden, Whakaata Māori).",
-      "channel_count": 52,
+      "channel_count": 50,
       "vpn_required": true
     },
     {
@@ -51,7 +51,7 @@
       "flag": "🌐",
       "region": "Global",
       "description": "24/7 World News, Weather, and Sports: CBS News, NBC News, ABC News, BBC News, Sky News, Al Jazeera, DW, France 24, Euronews, Bloomberg, Red Bull TV.",
-      "channel_count": 697,
+      "channel_count": 688,
       "vpn_required": false
     },
     {
@@ -60,7 +60,7 @@
       "flag": "🏆",
       "region": "Sports",
       "description": "Priority Live Sports: Formula 1 & Motorsports, Boxing, UFC & MMA, Soccer (FIFA+, beIN, CBS Golazo), NFL & American Football, NBA Basketball, MLB Baseball, Aussie Rules (7AFL, Channel 7 Melbourne, 7mate), Golf, Tennis, and Cricket.",
-      "channel_count": 233,
+      "channel_count": 202,
       "vpn_required": false
     },
     {
@@ -78,7 +78,7 @@
       "flag": "🎭",
       "region": "Novelas",
       "description": "24/7 Telenovelas, Latin dramas, Telemundo, Univision hits, and international series.",
-      "channel_count": 23,
+      "channel_count": 22,
       "vpn_required": false
     },
     {
@@ -95,8 +95,8 @@
       "name": "World Live TV (By Country)",
       "flag": "🗺️",
       "region": "Global",
-      "description": "Unified Discover catalog sortable across 171 countries/regions without cluttering your Stremio Home Board.",
-      "channel_count": 8127,
+      "description": "Unified Discover catalog sortable across 174 countries/regions without cluttering your Stremio Home Board.",
+      "channel_count": 7159,
       "vpn_required": false
     },
     {

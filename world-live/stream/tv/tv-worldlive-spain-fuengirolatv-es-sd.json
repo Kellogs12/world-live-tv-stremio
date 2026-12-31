@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://streaming004.gestec-video.com/hls/FTV.m3u8","name":"iptv-org","title":"Fuengirola TV"},{"url":"https://streaming004.gestec-video.com/hls/FTV.m3u8","name":"iptv-org (browser)","title":"Fuengirola TV\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

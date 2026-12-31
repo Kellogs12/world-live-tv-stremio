@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8","name":"iptv-org","title":"Ahora TV Tenerife"},{"url":"https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8","name":"iptv-org (browser)","title":"Ahora TV Tenerife\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://movil.ejeserver.com/live/atvcol.m3u8","name":"iptv-org","title":"ATV Colombia"},{"url":"https://movil.ejeserver.com/live/atvcol.m3u8","name":"iptv-org (browser)","title":"ATV Colombia\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

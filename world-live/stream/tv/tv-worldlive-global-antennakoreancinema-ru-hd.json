@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://live.antenna-tv.com/koreyskoe/index.m3u8","name":"iptv-org","title":"ANTENNA Korean Cinema"},{"url":"https://live.antenna-tv.com/koreyskoe/index.m3u8","name":"iptv-org (browser)","title":"ANTENNA Korean Cinema\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}

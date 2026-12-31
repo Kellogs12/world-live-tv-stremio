@@ -1,0 +1,1 @@
+{"streams":[{"url":"https://ott.god.tv/live/us/master.m3u8","name":"iptv-org","title":"GOD TV USA"},{"url":"https://ott.god.tv/live/us/master.m3u8","name":"iptv-org (browser)","title":"GOD TV USA\nFor Stremio Web without the streaming server","behaviorHints":{"proxyHeaders":{"response":{"content-type":"application/vnd.apple.mpegurl"}}}}]}
