@@ -11,6 +11,8 @@ on:
     paths:
       - 'generate.py'
       - 'sources.json'
+      - 'make_cards.py'
+      - 'cards.json'
 
 permissions:
   contents: write
@@ -19,7 +21,7 @@ permissions:
 jobs:
   update-channels:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -32,6 +34,13 @@ jobs:
       - name: Run Channel Generator
         run: |
           python generate.py
+
+      - name: Draw the channel cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          pip install --quiet pillow
+          python make_cards.py
 
       - name: Run Unit Tests
         run: |

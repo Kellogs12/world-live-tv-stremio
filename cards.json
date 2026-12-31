@@ -1,0 +1,372 @@
+{
+ "_about": "Artwork for the channel cards (make_cards.py). shows: a channel that is one show, by simplified name, to its IMDb id. tapes: words in a recorded block's name to a show in it; the first match wins. logos: a channel to a file in github.com/tv-logo/tv-logos, where the name alone finds the wrong one; \"\" draws the name in type, for channels whose list has another channel's logo. titled: shows whose picture already has the title on it. wrong_logo: shows whose title logo is another show's, or in another language; the name is typed instead.",
+ "logos": {
+  "yomtv": "",
+  "mtvspankinnew": "",
+  "tvshollywoodhistory": "",
+  "retrocrush": "",
+  "todonovelases": "",
+  "nickelodeonlive": "countries/united-states/nickelodeon-us.png"
+ },
+ "shows": {
+  "2020": "tt0124932",
+  "24hoursinaande": "tt2674484",
+  "25wordsorless": "tt8689502",
+  "48hours": "tt0271894",
+  "60minutesaustralia": "tt0309123",
+  "8outof10cats": "tt0465315",
+  "acountrypractice": "tt0086689",
+  "aftershockhomicidehunter": "tt1934673",
+  "ahaunting": "tt0484243",
+  "alfredhitchcockpresents": "tt0047708",
+  "allsaints": "tt0163924",
+  "americanninjawarrior": "tt1587934",
+  "americasgottalent": "tt0759364",
+  "americastestkitchen": "tt0437700",
+  "ancientaliens": "tt1643266",
+  "andromeda": "tt0213327",
+  "anewlifeinthesun": "tt9020376",
+  "angermanagement": "tt1986770",
+  "anthonybourdainpartsunknown": "tt2845786",
+  "antiquesroadtrip": "tt4353976",
+  "arewethereyet": "tt1544603",
+  "axmen": "tt1197649",
+  "badgirlsclub": "tt0914829",
+  "barbieandfriends": "tt2644032",
+  "baywatch": "tt0096542",
+  "bbcantiquesroadshow": "tt0200325",
+  "bbctopgear": "tt1628033",
+  "becker": "tt0174378",
+  "belowdeck": "tt2342499",
+  "betterhomesandgardens": "tt0185790",
+  "bionicwoman": "tt0880557",
+  "bizarrefoodswithandrewzimmern": "tt1138645",
+  "blueheelers": "tt0108709",
+  "bondirescue": "tt0963967",
+  "bondivet": "tt1723626",
+  "bordersecurityaustralia": "tt0439351",
+  "botched": "tt3781836",
+  "buzzfeedunsolved": "tt31551009",
+  "cashintheattic": "tt0426342",
+  "cheaters": "tt0270118",
+  "comedinewithme": "tt0820392",
+  "cookscountry": "tt1790939",
+  "cops": "tt0096563",
+  "criminalconfessions": "tt7449828",
+  "csicrimesceneinvestigation": "tt0247082",
+  "dallascowboycheerleadersmakingtheteam": "tt0491758",
+  "dancemoms": "tt1991410",
+  "dateline": "tt0103396",
+  "deadlywomen": "tt1319260",
+  "dealornodeal": "tt0493378",
+  "designatedsurvivor": "tt5296406",
+  "diagnosismurder": "tt0105986",
+  "divorcecourt": "tt0282291",
+  "doctorwho": "tt0056751",
+  "dogthebountyhunter": "tt0424627",
+  "dogwhisperer": "tt0423642",
+  "donttellthebride": "tt2074621",
+  "dragonsden": "tt0443370",
+  "drgmedicalexaminer": "tt0364314",
+  "drphil": "tt0329824",
+  "drybarcomedy": "tt7301292",
+  "embarrassingbodies": "tt1761449",
+  "escapetothecountry": "tt0390700",
+  "evolutionearth": "tt21086952",
+  "familyaffair": "tt0059982",
+  "familyfeud": "tt0177440",
+  "farscape": "tt0187636",
+  "fearfactor": "tt0278191",
+  "fifthgear": "tt0324679",
+  "forensicfiles": "tt0247882",
+  "fourinabed": "tt2632434",
+  "gardenrescue": "tt6354184",
+  "ghosthunters": "tt0426697",
+  "grahamnorton": "tt0924651",
+  "greatbritishmenu": "tt0977628",
+  "growinguphiphop": "tt5035202",
+  "hardcorepawn": "tt1674417",
+  "haveyoubeenpayingattention": "tt3295542",
+  "heartland": "tt1094229",
+  "hellskitchen": "tt0437005",
+  "hellskitchenus": "tt0437005",
+  "herculesthelegendaryjourneys": "tt0111999",
+  "highwaythruhell": "tt2390276",
+  "highwaytoheaven": "tt0086730",
+  "hoarders": "tt1497563",
+  "homeandaway": "tt0094481",
+  "homesunderthehammer": "tt0419336",
+  "hotelinspector": "tt1592235",
+  "hotones": "tt6556992",
+  "hunter": "tt0086734",
+  "iceroadtruckers": "tt1068912",
+  "isurvived": "tt1084694",
+  "itsshowtimeattheapollo": "tt0240272",
+  "jail": "tt1128727",
+  "johnnycarsontv": "tt0055708",
+  "judgejudy": "tt0115227",
+  "justforlaughsgags": "tt2486436",
+  "kersplat": "tt0125616",
+  "kimsconvenience": "tt5912064",
+  "lassie": "tt0046617",
+  "lasvegas": "tt0364828",
+  "latchkeytv": "tt0184111",
+  "lateniteswimclub": "tt0297494",
+  "lawandorder": "tt0098844",
+  "leaveittobeaver": "tt0050032",
+  "librarycard": "tt0108847",
+  "lidiaskitchen": "tt3698892",
+  "littlehouseontheprairie": "tt0071007",
+  "livepdpresents": "tt6225166",
+  "loveafterlockup": "tt7721986",
+  "marriedatfirstsight": "tt3868860",
+  "masterchef": "tt1433870",
+  "mcleodsdaughters": "tt0292414",
+  "meddlingkids": "tt0063950",
+  "medicalemergency": "tt0871848",
+  "midsomermurders": "tt0118401",
+  "mightymachines": "tt2309461",
+  "milliondollarlisting": "tt0815063",
+  "modernmarvels": "tt0199248",
+  "mosthaunted": "tt0362355",
+  "mrbean": "tt0280277",
+  "mrbeanliveaction": "tt0096657",
+  "mtvridiculousness": "tt1820166",
+  "mtvtheshores": "tt1960255",
+  "murdershewrote": "tt0086765",
+  "murdochmysteries": "tt1091909",
+  "mylittlepony": "tt0184761",
+  "mysterysciencetheater3000": "tt0094517",
+  "mythbusters": "tt0383126",
+  "nashbridges": "tt0115285",
+  "ncis": "tt0364845",
+  "obsessivecompulsivecleaners": "tt2675448",
+  "outbacktruckers": "tt4345548",
+  "ovatv": "tt0088863",
+  "pbsnature": "tt0083452",
+  "pointless": "tt1509677",
+  "portlandia": "tt1780441",
+  "powerrangers": "tt0106064",
+  "prisonercellblockh": "tt0077064",
+  "projectrunway": "tt0437741",
+  "rainbowrangers": "tt7967882",
+  "realhousewives": "tt1720601",
+  "rivermonsters": "tt1476750",
+  "rocketpunch": "tt0159172",
+  "rookieblue": "tt1442065",
+  "saturdaykitchen": "tt0862621",
+  "saturdaymorning": "tt0131613",
+  "saturdaynightlive": "tt0072562",
+  "savedbythebell": "tt0096694",
+  "sayyestothedress": "tt1166709",
+  "seinfeld": "tt0098904",
+  "shockwave": "tt1150811",
+  "snl": "tt0072562",
+  "spongebobsquarepants": "tt0206512",
+  "startrekanimation": "tt0069637",
+  "storagewars": "tt1785123",
+  "supermarketsweep": "tt0180384",
+  "tattoofixers": "tt5307354",
+  "teletubbies": "tt0142055",
+  "thankgodyourehere": "tt0809816",
+  "theblock": "tt0418372",
+  "thebobross": "tt0383795",
+  "theboldandthebeautiful": "tt0092325",
+  "thecarolburnettshow": "tt0061240",
+  "thecheapseats": "tt15073262",
+  "theconners": "tt8595140",
+  "thecookup": "tt7879596",
+  "thecube": "tt14539052",
+  "thefbi": "tt0058801",
+  "thefbifiles": "tt0309152",
+  "thefirst48": "tt0423652",
+  "thefirst48andbeyond": "tt0423652",
+  "thegrahamnortonshow": "tt0924651",
+  "thehotelinspector": "tt1183335",
+  "theloneranger": "tt0041038",
+  "theonlywayisessex": "tt1737565",
+  "theosbournes": "tt0306370",
+  "thepriceisrightthebarkerera": "tt0068120",
+  "therealhousewives": "tt1720601",
+  "therifleman": "tt0051308",
+  "thetwilightzone": "tt0052520",
+  "thevirginian": "tt0055710",
+  "thewalkingdeaduniverse": "tt1520211",
+  "thewickedtuna": "tt2191567",
+  "theyorkshirevet": "tt5016662",
+  "theyorkshirevetandfriends": "tt5016662",
+  "thisoldhouse": "tt0078701",
+  "tinyhousenation": "tt3869500",
+  "tippingpoint": "tt2841872",
+  "topgear": "tt1628033",
+  "transformers": "tt0086817",
+  "truckinghell": "tt8571524",
+  "undercoverboss": "tt1442553",
+  "unsolvedmysteries": "tt0094574",
+  "untoldstoriesoftheer": "tt0437043",
+  "warnerbrostvdeadliestcatch": "tt0446809",
+  "warnerbrostvhousehunters": "tt0369117",
+  "waterrats": "tt0115417",
+  "wendywilliams": "tt1261356",
+  "whowantstobeamillionaire": "tt0166064",
+  "wickedtuna": "tt2191567",
+  "winnersandlosers": "tt1767256",
+  "winxclubtv": "tt0421482",
+  "worldofloveisland": "tt4770018",
+  "worldofsurvivor": "tt0239195",
+  "worldpokertour": "tt0363391",
+  "xenawarriorprincess": "tt0112230",
+  "yugioh": "tt0249327",
+  "kitchennightmares": "tt0983514",
+  "transformerstv": "tt0086817",
+  "pbsantiquesroadshow": "tt0159847",
+  "thenewdetectives": "tt0279573",
+  "aircrashinvestigations": "tt0386950",
+  "maydayairdisaster": "tt0386950"
+ },
+ "tapes": [
+  [
+   "DBZ",
+   "tt0214341"
+  ],
+  [
+   "Dragon Ball Z",
+   "tt0214341"
+  ],
+  [
+   "Dragon Ball",
+   "tt0088509"
+  ],
+  [
+   "Sailor Moon",
+   "tt0114327"
+  ],
+  [
+   "Tenchi",
+   "tt0105559"
+  ],
+  [
+   "G Gundam",
+   "tt0159182"
+  ],
+  [
+   "Gundam",
+   "tt0159193"
+  ],
+  [
+   "Justice League",
+   "tt0275137"
+  ],
+  [
+   "Naruto",
+   "tt0409591"
+  ],
+  [
+   "Blue Submarine",
+   "tt0278926"
+  ],
+  [
+   "Giant Robot",
+   "tt0280240"
+  ],
+  [
+   "Pokemon",
+   "tt0168366"
+  ],
+  [
+   "Yu-Gi-Oh",
+   "tt0249327"
+  ],
+  [
+   "Monster Rancher",
+   "tt0218775"
+  ],
+  [
+   "Powerpuff",
+   "tt0175058"
+  ],
+  [
+   "Ed, Edd",
+   "tt0184111"
+  ],
+  [
+   "Scooby-Doo",
+   "tt0063950"
+  ],
+  [
+   "Hey Arnold",
+   "tt0115200"
+  ],
+  [
+   "SpongeBob",
+   "tt0206512"
+  ],
+  [
+   "TaleSpin",
+   "tt0098924"
+  ],
+  [
+   "Bonkers",
+   "tt0108783"
+  ],
+  [
+   "DuckTales",
+   "tt0092345"
+  ],
+  [
+   "Batman",
+   "tt0103359"
+  ],
+  [
+   "ReBoot",
+   "tt0108903"
+  ],
+  [
+   "Total Drama",
+   "tt1173427"
+  ],
+  [
+   "Lupin",
+   "tt0159192"
+  ],
+  [
+   "Midnight Run",
+   "tt0266171"
+  ],
+  [
+   "Cartoon Cartoon",
+   "tt0115157"
+  ],
+  [
+   "SNICK",
+   "tt0103352"
+  ],
+  [
+   "Adult Swim",
+   "tt0213338"
+  ]
+ ],
+ "titled": [
+  "tt0086765",
+  "tt0270118",
+  "tt0280240",
+  "tt0309123",
+  "tt0324679",
+  "tt0364314",
+  "tt0383795",
+  "tt0390700",
+  "tt0439351",
+  "tt0465315",
+  "tt0963967",
+  "tt1497563",
+  "tt1723626",
+  "tt1960255",
+  "tt2674484",
+  "tt3781836",
+  "tt4345548"
+ ],
+ "wrong_logo": [
+  "tt0163924",
+  "tt4353976"
+ ]
+}

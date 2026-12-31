@@ -87,7 +87,7 @@ class TestMarathons(unittest.TestCase):
                 self.assertEqual(m["type"], "tv")
                 self.assertTrue(bool(m["name"]), f"Missing channel name: {cid}")
                 self.assertTrue(bool(m["poster"]), f"Missing poster: {cid}")
-                self.assertEqual(m["posterShape"], "square")
+                self.assertEqual(m["posterShape"], "landscape")
                 self.assertTrue(bool(m.get("description")), f"Missing description: {cid}")
                 all_channel_ids.add(cid)
 
