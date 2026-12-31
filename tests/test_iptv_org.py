@@ -130,7 +130,7 @@ class TestIptvOrgIntegration(unittest.TestCase):
             au_meta = os.path.join(tmpdir, "au", "meta", "tv")
             au_stream = os.path.join(tmpdir, "au", "stream", "tv")
             generate.write_json(os.path.join(au_cat, "au-fta.json"), {
-                "metas": [{"id": "tv-au-abc", "type": "tv", "name": "ABC TV", "poster": "http://insecure.example/logo.png", "posterShape": "landscape", "description": "ABC"}]
+                "metas": [{"id": "tv-au-abc", "type": "tv", "name": "ABC TV", "poster": "http://insecure.example/logo.png", "posterShape": "square", "description": "ABC"}]
             })
             generate.write_json(os.path.join(au_meta, "tv-au-abc.json"), {"meta": {"description": "ABC Full"}})
             generate.write_json(os.path.join(au_stream, "tv-au-abc.json"), {"streams": [{"url": "https://abc.example/live.m3u8", "name": "Live", "title": "ABC"}]})
@@ -169,7 +169,7 @@ class TestIptvOrgIntegration(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmpdir:
             au_cat = os.path.join(tmpdir, "au", "catalog", "tv")
             generate.write_json(os.path.join(au_cat, "au-fta.json"), {
-                "metas": [{"id": "tv-au-abc", "type": "tv", "name": "ABC TV", "poster": "https://ok.example/abc.png", "posterShape": "landscape", "description": "ABC"}]
+                "metas": [{"id": "tv-au-abc", "type": "tv", "name": "ABC TV", "poster": "https://ok.example/abc.png", "posterShape": "square", "description": "ABC"}]
             })
 
             def fake_logo_probe(u, timeout=3.0):

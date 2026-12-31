@@ -154,7 +154,7 @@ def logo_card(im, name):
     base = colour_for(name)
     if vivid:
         base = collections.Counter(tuple(c // 32 * 32 + 16 for c in p[:3]) for p in vivid).most_common(1)[0][0]
-    if dark > .3 and white < .25:
+    if dark > .3 and white < .25 or dark > .12 and white < .05:
         return place(gradient(base, light=True), im, .6, .56)
     # a logo that is mostly one colour would sink into a card of that colour: a near-black one instead
     if len(vivid) > len(seen) * .5:
