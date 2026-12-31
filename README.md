@@ -104,3 +104,7 @@ To add another country:
 - **Dual Streams:** Every channel includes **Live** (for Stremio Android, Desktop, TV) and **Live (browser)** with `proxyHeaders` for **Stremio Web**.
 - **AIOStreams Support:** Can be added as a Custom addon in AIOStreams.
 - **Modular Addons:** Users install only the countries they watch, avoiding catalog clutter.
+
+## Channel artwork
+
+`make_cards.py` draws a 16:9 card for every live channel after `generate.py` runs (weekly, in the workflow): a show's own picture for channels that are one show, otherwise the network's logo on a card in its colours, otherwise its name. `cards.json` says which channel is which show and fixes wrong logos. Logos come from [tv-logo/tv-logos](https://github.com/tv-logo/tv-logos) and the channel lists; show pictures from Metahub. The type is Bebas Neue (SIL Open Font License).
